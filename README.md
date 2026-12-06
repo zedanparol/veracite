@@ -7,6 +7,41 @@ Team 7 · SP Jain AI Club Hackathon 2026 · Krishna Mathur · Zedan Nasir Parol 
 
 > 📊 **Live status:** [`docs/STATUS.md`](docs/STATUS.md) (auto-updated on every push) · 🌐 **Live site:** https://veracite.vercel.app (start at [/xray](https://veracite.vercel.app/xray))
 
+## Overview, screenshots and guide
+
+*Next.js 16 · React Three Fiber · Team 7 · SP Jain AI Club Hackathon 2026 · Fork of krish2105/veracite*
+
+A research assistant that cannot invent a reference. AI agents may only cite records fetched from public registries, and plain code checks every reference twice.
+
+![Veracite reference X-ray](docs/screenshots/veracite-input.jpg)  
+Reference X-ray: paste up to 30 references in any style.
+
+![Veracite results](docs/screenshots/veracite-results.jpg)  
+Result on the built-in test list: 8 checked in 3 seconds. 3 verified, 1 needs a fix, 2 mismatch, 1 retracted, 1 not found.
+
+### What it does
+
+- Checks each reference against Crossref, OpenAlex and arXiv and compares DOI, title, authors, year and journal field by field.
+- Labels every sentence as Verified, Reported (not checked), AI reasoning or Not found.
+- Exports an APA 7 list, an AI-use statement from the logs, and a certificate a professor can re-verify by QR code.
+
+### How to use it
+
+1. Open the **X-ray** page.
+2. Paste your references, or press **Load test list** to try the built-in set that includes deliberate fakes.
+3. Press **X-ray** and read each result.
+4. Add the good ones to your list and copy APA 7 and the AI-use statement.
+
+### Why it helps
+
+- Catches made-up or wrong citations before a marker does, including retracted papers.
+- Gives students a record of exactly how AI was used.
+- Keeps the person in charge: they approve the plan, sources and claims.
+
+> **Note.** Team project by Krishna Mathur, Zedan Nasir Parol and Avighna Gavhane. This copy is a fork of krish2105/veracite.
+
+**Live site:** https://veracite.vercel.app/xray
+
 ## What it does
 Students use AI to find sources, and AI invents references: a real author with the wrong paper, a DOI that doesn't exist. Veracite combines a reference manager with a crew of AI agents (Planner, Scout, Reader, Scribe, Skeptic). They **can only cite records fetched from public registries** (Crossref, OpenAlex, arXiv), and a **code-only Verifier** cross-checks every reference in two registries.
 - Every sentence is labelled **Verified · Reported, not checked · AI reasoning · Not found**.
